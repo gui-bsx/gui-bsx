@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAFAFC"/>
+      <stop offset="1" stop-color="#F1F0F8"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 60) rotate(90) scale(280 440)">
+      <stop offset="0" stop-color="#7C6CF2" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7C6CF2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 360) rotate(90) scale(220 380)">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="80" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14151C"/>
+      <stop offset="1" stop-color="#5B4CD6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#14151C" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="360" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glowA)"/>
+    <rect width="1200" height="360" fill="url(#glowB)"/>
+
+    <g transform="translate(990 180)" stroke="#5B4CD6">
+      <circle r="100" stroke-opacity="0.12"/>
+      <circle r="68" stroke-opacity="0.20"/>
+      <circle r="36" stroke-opacity="0.30"/>
+      <circle cx="70.7" cy="-70.7" r="4" fill="#5B4CD6" stroke="none"/>
+      <circle cx="-48" cy="48" r="3" fill="#0D9488" stroke="none"/>
+      <circle r="5" fill="#14151C" stroke="none"/>
+    </g>
+
+    <text x="80" y="82" fill="#6B6F82" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace" font-size="15" letter-spacing="2">~/dev</text>
+    <rect x="262" y="64" width="104" height="24" rx="12" fill="#14B8A6" fill-opacity="0.10" stroke="#0D9488" stroke-opacity="0.35"/>
+    <circle cx="278" cy="76" r="3.5" fill="#0D9488"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="290" y="81" fill="#0F766E" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">BUILDING</text>
+
+    <text x="78" y="154" fill="url(#name)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="-1.5">Dev &amp; Maker</text>
+    <text x="80" y="196" fill="#2A2C38" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.3">Software  •  Automation  •  Hardware  •  Security</text>
+    <text x="80" y="230" fill="#5A5E70" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17">Explorando tecnologia, construindo soluções e aprendendo na prática.</text>
+
+    <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#4338CA">
+      <rect x="80" y="268" width="96" height="32" rx="16" fill="#7C6CF2" fill-opacity="0.08" stroke="#5B4CD6" stroke-opacity="0.25"/>
+      <text x="128" y="289">Backend</text>
+      <rect x="186" y="268" width="156" height="32" rx="16" fill="#7C6CF2" fill-opacity="0.08" stroke="#5B4CD6" stroke-opacity="0.25"/>
+      <text x="264" y="289">AI &amp; Automation</text>
+      <rect x="352" y="268" width="170" height="32" rx="16" fill="#7C6CF2" fill-opacity="0.08" stroke="#5B4CD6" stroke-opacity="0.25"/>
+      <text x="437" y="289">Embedded Systems</text>
+      <rect x="532" y="268" width="140" height="32" rx="16" fill="#7C6CF2" fill-opacity="0.08" stroke="#5B4CD6" stroke-opacity="0.25"/>
+      <text x="602" y="289">Cybersecurity</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="19.5" stroke="#14151C" stroke-opacity="0.08"/>
+</svg>

@@ -1,0 +1,30 @@
+name: Gerar cobrinha
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # a cada 12 horas
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#5B4CD6&color_dots=#ebedf0,#d9d5fb,#b3aaf6,#7c6cf2,#5b4cd6
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#B9B3FF&color_dots=#161b22,#2a2550,#433a8c,#6a5ad8,#b9b3ff
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
