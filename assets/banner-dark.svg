@@ -46,7 +46,7 @@
     <!-- name + lines -->
     <text x="78" y="154" fill="url(#name)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="600" letter-spacing="-1.5">Dev &amp; Maker</text>
     <text x="80" y="196" fill="#D4D6E2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.3">Software  •  Automation  •  Hardware  •  Security</text>
-    <text x="80" y="230" fill="#8B8FA3" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17">Explorando tecnologia, construindo soluções e aprendendo na prática.</text>
+    <text x="80" y="230" fill="#8B8FA3" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17">Exploring technology, building solutions and learning by doing.</text>
 
     <!-- chips -->
     <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#C9C5FF">

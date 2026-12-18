@@ -6,40 +6,40 @@
 
 <br>
 
-Desenvolvedor de software com interesse em **backend, APIs, automação e integração de sistemas**. Gosto de transformar problemas reais em soluções práticas, explorar novas tecnologias e entender como as coisas funcionam além da superfície.
+Software developer interested in **backend, APIs, automation and systems integration**. I enjoy turning real problems into practical solutions, exploring new technologies and understanding how things work beneath the surface.
 
-Também exploro o universo de **hardware, sistemas embarcados, redes e cibersegurança**, desenvolvendo projetos que conectam software e mundo físico.
+I also explore **hardware, embedded systems, networking and cybersecurity**, building projects that connect software to the physical world.
 
-### 🔭 Atualmente explorando
+### 🔭 Currently exploring
 
-- **Software:** APIs REST, aplicações multiplataforma e arquitetura de sistemas
-- **Automação:** integrações, agentes de IA e otimização de processos
-- **Hardware:** ESP32, M5Stack, eletrônica e sistemas embarcados
-- **Infraestrutura:** Linux, Docker, homelab e redes
-- **Cibersegurança:** análise de segurança, protocolos e experimentação em ambientes controlados
+- **Software:** REST APIs, cross-platform applications and system architecture
+- **Automation:** integrations, AI agents and process optimization
+- **Hardware:** ESP32, M5Stack, electronics and embedded systems
+- **Infrastructure:** Linux, Docker, homelab and networking
+- **Cybersecurity:** security analysis, protocols and experimentation in controlled environments
 
 <table>
   <tr>
     <td valign="top" width="50%">
 
-### 🛠️ Projetos e experimentos
+### 🛠️ Projects and experiments
 
-- Automação de processos e documentos eletrônicos
-- Aplicações e ferramentas para problemas do cotidiano
-- Projetos com microcontroladores e dispositivos embarcados
-- Automações inteligentes e integrações com IA
-- Laboratórios pessoais de infraestrutura, redes e segurança
+- Process and electronic document automation
+- Apps and tools for everyday problems
+- Microcontroller and embedded device projects
+- Smart automations and AI integrations
+- Personal infrastructure, networking and security labs
 
 </td>
     <td valign="top" width="50%">
 
-### 🧠 Filosofia
+### 🧠 Philosophy
 
-- Entender o problema antes de escrever código
-- Priorizar simplicidade, organização e manutenção
-- Automatizar tarefas repetitivas
-- Aprender construindo e experimentando
-- Explorar tecnologias além do código
+- Understand the problem before writing code
+- Favor simplicity, organization and maintainability
+- Automate repetitive tasks
+- Learn by building and experimenting
+- Explore technology beyond code
 
 </td>
   </tr>
@@ -55,4 +55,4 @@ Também exploro o universo de **hardware, sistemas embarcados, redes e cibersegu
 
 ---
 
-<p align="center"><b>Construindo, experimentando e aprendendo continuamente.</b></p>
+<p align="center"><b>Always building, experimenting and learning.</b></p>
